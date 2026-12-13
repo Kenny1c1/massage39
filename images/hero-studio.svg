@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" fill="none">
+  <defs>
+    <linearGradient id="bgWall" x1="0" y1="0" x2="800" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6EFE6"/>
+      <stop offset="55%" stop-color="#EFE6D8"/>
+      <stop offset="100%" stop-color="#E4D8C6"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="72%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#F8EBD6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EFE6D8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="archFill" x1="210" y1="90" x2="590" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="100%" stop-color="#EAE0D1"/>
+    </linearGradient>
+    <linearGradient id="linen" x1="120" y1="420" x2="680" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="100%" stop-color="#E8DEC9"/>
+    </linearGradient>
+    <linearGradient id="vase" x1="480" y1="300" x2="560" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D29E7C"/>
+      <stop offset="100%" stop-color="#A86E4E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm limewash wall -->
+  <rect width="800" height="640" fill="url(#bgWall)"/>
+  <rect width="800" height="640" fill="url(#sunGlow)"/>
+
+  <!-- Architectural recessed arch -->
+  <path d="M190 540 V250 C190 134 284 64 400 64 C516 64 610 134 610 250 V540 Z" fill="url(#archFill)" stroke="#DFD3C0" stroke-width="2"/>
+
+  <!-- Soft sunlight stripes across arch -->
+  <path d="M480 90 L610 175 V260 L410 130 Z" fill="#FFFDF9" fill-opacity="0.45"/>
+  <path d="M350 140 L610 310 V385 L290 178 Z" fill="#FFFDF9" fill-opacity="0.28"/>
+
+  <!-- Travertine side table -->
+  <rect x="468" y="424" width="124" height="16" rx="4" fill="#DDD0BC"/>
+  <rect x="484" y="440" width="92" height="100" rx="6" fill="#D2C3AC"/>
+
+  <!-- Ceramic vase -->
+  <path d="M512 318 C512 318 492 346 492 378 C492 408 506 424 530 424 C554 424 568 408 568 378 C568 346 548 318 548 318 Z" fill="url(#vase)"/>
+  <ellipse cx="530" cy="318" rx="18" ry="5" fill="#9A6042"/>
+
+  <!-- Eucalyptus branches -->
+  <g stroke="#5C6F5B" stroke-width="2.4" stroke-linecap="round">
+    <path d="M526 318 C514 270 494 218 468 170"/>
+    <path d="M532 318 C544 260 564 210 584 168"/>
+    <path d="M529 318 C528 256 520 202 522 146"/>
+  </g>
+  <g fill="#6E826C" fill-opacity="0.88">
+    <ellipse cx="484" cy="242" rx="16" ry="10" transform="rotate(-32 484 242)"/>
+    <ellipse cx="508" cy="224" rx="15" ry="9" transform="rotate(24 508 224)"/>
+    <ellipse cx="472" cy="198" rx="14" ry="9" transform="rotate(-40 472 198)"/>
+    <ellipse cx="496" cy="182" rx="12" ry="8" transform="rotate(20 496 182)"/>
+    <ellipse cx="556" cy="244" rx="16" ry="10" transform="rotate(28 556 244)"/>
+    <ellipse cx="542" cy="206" rx="15" ry="9" transform="rotate(-24 542 206)"/>
+    <ellipse cx="574" cy="194" rx="14" ry="8" transform="rotate(35 574 194)"/>
+    <ellipse cx="520" cy="164" rx="13" ry="8" transform="rotate(-12 520 164)"/>
+  </g>
+
+  <!-- Minimalist wooden massage table with natural linen -->
+  <rect x="112" y="458" width="380" height="58" rx="22" fill="url(#linen)" stroke="#DFD4C2" stroke-width="2"/>
+  <!-- Folded linen bolster pillow -->
+  <rect x="136" y="432" width="112" height="36" rx="18" fill="#FBF8F2" stroke="#DFD4C2" stroke-width="1.8"/>
+  <!-- Soft draped throw -->
+  <path d="M312 458 H434 C444 458 452 466 452 476 V538 C430 532 396 544 366 538 C338 532 320 538 302 536 V472 C302 464 306 458 312 458 Z" fill="#C9D2C4" fill-opacity="0.72"/>
+  <!-- Wooden table legs -->
+  <rect x="148" y="516" width="16" height="86" rx="4" fill="#9E7E5F"/>
+  <rect x="444" y="516" width="16" height="86" rx="4" fill="#9E7E5F"/>
+  <rect x="164" y="556" width="280" height="8" rx="4" fill="#B29273"/>
+
+  <!-- Smooth basalt stones stack on foreground corner -->
+  <ellipse cx="640" cy="542" rx="48" ry="18" fill="#5A554E"/>
+  <ellipse cx="638" cy="522" rx="36" ry="14" fill="#6F6960"/>
+  <ellipse cx="640" cy="505" rx="24" ry="10" fill="#847D72"/>
+
+  <!-- Subtle organic horizon floor line -->
+  <line x1="60" y1="602" x2="740" y2="602" stroke="#D5C7B2" stroke-width="2" stroke-linecap="round"/>
+</svg>
